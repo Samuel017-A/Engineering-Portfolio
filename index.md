@@ -5,4 +5,4 @@ title: Home
 
 ## About me
 
-I am a Mechanical Engineering Student at Cornell University, Class of 2029, focused on developing strong engineering analysis and design skills through coursework and hands-on projects.
+I am Samuel Castellon, a Mechanical Engineering student at Cornell University in the class of 2029. I am interested in Aerospace Engineering and enjoy applying engineering analysis to real-world design problems.

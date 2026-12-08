@@ -3,15 +3,15 @@
 # This config file is meant for settings that affect your entire site, values
 # which you are expected to set up once and rarely need to edit after that.
 # For technical reasons, this file is *NOT* reloaded automatically when you use
-# `jekyll serve`. If you change this file, please restart the server process.
+# `jekyll serve`. If you change this file, restart the server process.
 
 
 # Site Settings
-title                    : Your Name
-name                     : Your Name
+title                    : Samuel Castellon
+name                     : Samuel Castellon
 # One line about you. It appears under your name on the home page, and it is
 # what search engines and messaging apps show when someone shares your link.
-description              : "Mechanical engineering student at Cornell. [What you like working on.]"
+description              : "Mechanical Engineering Student at Cornell, class of 2029, interested in Aerospace Engineering"
 
 # Theme and Style
 theme: jekyll-theme-minimal
@@ -41,11 +41,10 @@ plugins:
 
 # Files that live in this repository but are never published to the web.
 # Setting this replaces Jekyll's own default list, so the Gemfile and vendor
-# entries below are the defaults kept in place, not new ones.
+# entries below are the defaults kept in place, not used in production.
 exclude:
   - README.md
   - assets/readme/
   - Gemfile
   - Gemfile.lock
   - vendor/
-
