@@ -50,15 +50,15 @@ The project also examined how differences in refrigerant properties affect the d
 
 The following document contains my detailed calculations, thermodynamic state analysis, performance comparison, and engineering discussion.
 
-[View Complete Solution (PDF)]({{ "/assets/pdfs/thermodynamics-solution.pdf" | relative_url }})
+[View Complete Solution (PDF)]({{ "/assets/thermodynamics-solution.pdf" | relative_url }})
 
 <iframe
-  src="{{ '/assets/pdfs/thermodynamics-solution.pdf' | relative_url }}"
+  src="{{ '/assets/thermodynamics-solution.pdf' | relative_url }}"
   width="100%"
   height="850px"
   style="border: 1px solid #ccc; border-radius: 6px;">
 </iframe>
 
-<a href="{{ '/assets/pdfs/thermodynamics-solution.pdf' | relative_url }}" download>
+<a href="{{ '/assets/thermodynamics-solution.pdf' | relative_url }}" download>
   Download Solution PDF
 </a>
