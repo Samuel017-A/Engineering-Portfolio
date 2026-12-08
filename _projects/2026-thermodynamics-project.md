@@ -1,12 +1,15 @@
+
 ---
 layout: project
 title: Automobile Air-Conditioning System Redesign
-description: Thermodynamic Analysis and Refrigerant Conversion from R-134a to R-1234yf
+description: Class project.
 technologies:
   - Thermodynamic Analysis
   - Vapor-Compression Refrigeration
   - Refrigerant Property Tables
 featured: true
+image: /assets/images/old-radio.jpg
+imagealt: Automobile air-conditioning thermodynamics project
 ---
 
 ## Project Overview
@@ -43,7 +46,7 @@ The analysis included:
 
 ## Engineering Considerations
 
-The project also examined how differences in refrigerant properties affect the design and performance of an air-conditioning system. In particular, I evaluated why changes to the compressor and expansion valve may be necessary even when the required cooling capacity remains unchanged.
+The project also examined how differences in refrigerant properties affect the design and performance of an air-conditioning system.
 
 ## Complete Solution
 
