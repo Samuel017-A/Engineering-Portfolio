@@ -19,10 +19,19 @@ I decided to go with a Warren truss because of its simple geometry. I chose a he
 
 The project was done primarily through hand calculations. I went through different design iterations, comparing materials and cross-sections and checking the members for stress and buckling.
 
----
+## Complete Solution
 
-## Project Report
+The following document contains my detailed structural analysis, hand calculations, design iterations, and final drawings for the pedestrian truss bridge.
 
-The full project, including my drawings, calculations, and design iterations, can be found in the PDF below.
+[View Complete Solution (PDF)](https://raw.githubusercontent.com/Samuel017-A/Engineering-Portfolio/refs/heads/main/assets/Final%20Project.pdf)
 
-[**Download Final Project (PDF)**](https://github.com/Samuel017-A/Engineering-Portfolio/raw/refs/heads/main/assets/Final%20Project.pdf)
+<iframe
+  src="https://raw.githubusercontent.com/Samuel017-A/Engineering-Portfolio/refs/heads/main/assets/Final%20Project.pdf"
+  width="100%"
+  height="850px"
+  style="border: 1px solid #ccc; border-radius: 6px;">
+</iframe>
+
+<a href="https://raw.githubusercontent.com/Samuel017-A/Engineering-Portfolio/refs/heads/main/assets/Final%20Project.pdf" download>
+  Download Solution PDF
+</a>
