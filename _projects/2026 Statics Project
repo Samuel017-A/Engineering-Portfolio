@@ -7,21 +7,37 @@ technologies:
   - Structural Analysis
   - Hand Calculations
 featured: true
+image: /assets/images/truss-bridge.jpg
+imagealt: Pedestrian Warren truss bridge statics project
 ---
 
-## Overview
+## Project Overview
 
-For my Statics class at Cornell, we were asked to design a pedestrian bridge that could withstand different loading conditions while accounting for material usage, weight, and cost.
+For my Statics class at Cornell University, I designed a pedestrian bridge to withstand different loading conditions while accounting for material usage, structural weight, and cost.
 
-## Design
+## Design Requirements
 
-I decided to go with a Warren truss because of its simple geometry. I chose a height of 2.5 meters to account for pedestrian safety, since the bridge would be located over a gorge.
+The bridge needed to provide a safe crossing over a gorge while meeting structural requirements under the specified loading conditions. A bridge height of 2.5 meters was selected to account for pedestrian safety.
 
-The project was done primarily through hand calculations. I went through different design iterations, comparing materials and cross-sections and checking the members for stress and buckling.
+## Engineering Analysis
+
+I chose a Warren truss for its simple, efficient geometry. The project was completed primarily through hand calculations, with multiple design iterations used to compare materials and cross-sections.
+
+The analysis included:
+
+- Structural response under different loading conditions.
+- Member stress checks.
+- Buckling checks.
+- Comparisons of materials and cross-sections.
+- Consideration of material usage, weight, and cost.
+
+## Engineering Considerations
+
+The design process balanced structural performance and pedestrian safety with material requirements and overall cost. Iterative hand calculations helped evaluate the truss members and refine the final design.
 
 ## Complete Solution
 
-The following document contains my detailed structural analysis, hand calculations, design iterations, and final drawings for the pedestrian truss bridge.
+The following document contains the detailed structural analysis, hand calculations, design iterations, and final drawings for the pedestrian truss bridge.
 
 [View Complete Solution (PDF)](https://raw.githubusercontent.com/Samuel017-A/Engineering-Portfolio/refs/heads/main/assets/Final%20Project.pdf)
 
