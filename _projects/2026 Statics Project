@@ -1,7 +1,7 @@
 ---
 layout: project
-title: Truss Bridge Design
-description: Statics Final Design Project
+title: Pedestrian Truss Bridge
+description: Statics Final Design Project | Cornell University
 technologies:
   - Engineering Statics
   - Structural Analysis
@@ -9,25 +9,20 @@ technologies:
 featured: true
 ---
 
-## Project Overview
+## Overview
 
-For my Statics class at Cornell, we were asked to design a 
-pedestrian bridge that could withstand different loading 
-conditions.
+For my Statics class at Cornell, we were asked to design a pedestrian bridge that could withstand different loading conditions while accounting for material usage, weight, and cost.
 
-For my design, I decided to go with a Warren truss because of 
-its simple geometry. I chose a height of 2.5 meters since the 
-bridge would be located over a gorge, and I wanted to account 
-for the safety of pedestrians.
+## Design
 
-Most of the project was done through hand calculations. I went 
-through different design iterations, changing the materials and 
-cross-sections of the members to try to find a good balance 
-between weight, strength, and cost.
+I decided to go with a Warren truss because of its simple geometry. I chose a height of 2.5 meters to account for pedestrian safety, since the bridge would be located over a gorge.
+
+The project was done primarily through hand calculations. I went through different design iterations, comparing materials and cross-sections and checking the members for stress and buckling.
+
+---
 
 ## Project Report
 
-The full project, including my drawings, calculations, and 
-design iterations, can be found in the PDF below.
+The full design, drawings, calculations, and design iterations are included in the report below.
 
-[Download Project Report]({{ "/assets/Truss_Project.pdf" | relative_url }})
+[**Download Full Project Report (PDF)**]({{ "/assets/Truss_Project.pdf" | relative_url }})
