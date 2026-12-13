@@ -11,7 +11,7 @@ image: /assets/images/truss-bridge.jpg
 imagealt: Pedestrian Warren truss bridge statics project
 ---
 
-## Project Overview
+Project Overview:
 
 For my Statics class at Cornell University, I designed a pedestrian bridge to withstand different loading conditions while accounting for material usage, structural weight, and cost.
 
@@ -31,7 +31,7 @@ The analysis included:
 - Comparisons of materials and cross-sections.
 - Consideration of material usage, weight, and cost.
 
-## Engineering Considerations
+Engineering Consideration:
 
 The design process balanced structural performance and pedestrian safety with material requirements and overall cost. Iterative hand calculations helped evaluate the truss members and refine the final design.
 
