@@ -1,16 +1,16 @@
+
 ---
 layout: project
-title: "Engineering Leadership - Semester 1"
-description: "My leadership development, personal values, and pursuit of balance."
+title: Engineering Leadership - Semester 1
+description: My reflections on who I am at my best, what I want to work towards, and what I have learned about leadership.
 technologies:
-  - Leadership
+  - ENGRG 3900
+  - Self-Awareness
   - Teamwork
   - Mentorship
 featured: true
-published: true
-permalink: /projects/2026-leadership-semester-1/
 image: /assets/images/leadership-cover.jpg
-imagealt: "Engineering Leadership at Cornell University"
+imagealt: Samuel wearing his Cornell Rocketry quarter-zip
 ---
 
 ## A little about me
@@ -18,6 +18,10 @@ imagealt: "Engineering Leadership at Cornell University"
 I am a mechanical engineering student at Cornell, class of 2029, interested in aerospace engineering and part of the Cornell Rocketry Team. Throughout this semester in the Engineering Leadership Program, I have spent a lot of time thinking about who I am, both in the context of me and in the context of other people.
 
 After reading all my past assignments, I found a huge contradiction of my idea of me. Trying to solve this contradiction though, showed me my ideal Leadership Self.
+
+## What I thought leadership was before
+
+Before joining the amazing Kestrel Cohort, my idea of leadership was centered around a group of people trying to complete a task, a group of people that were led by the person with the most experience or vision. It seemed rather selfish, and since then I have learned a lot.
 
 ## My values
 
@@ -55,7 +59,7 @@ My five CliftonStrengths are **Achiever, Strategic, Relator, Individualization a
   <figcaption class="small text-muted mt-2">Doing analysis with the people around me.</figcaption>
 </figure>
 
-At my worst, I let my gremlin act and take the height of my strengths to the extreme where I trap and lock myself in the basements of my strengths. When I am under pressure, I sometimes allow myself to get to the point where out of irrational fear I start overworking not from a healthy place, but from a place of panic.
+At my worst, I take the height of my strengths to the extreme where I trap and lock myself in the basements of my strengths. When I am under pressure, I sometimes allow myself to get to the point where out of fear or worry I start overworking not from a healthy place, but from a place of panic.
 
 I remember staying up with my project team to get analysis done, and remembering the experience with a smile. I also remember doing analysis at 2-am, pushing through a second all-nighter, seeing my analysis as worthless and thinking the people around me saw it too. What changed was not necessarily the pressure I was under or what I was doing, but where my drive to do it came from.
 
@@ -76,11 +80,11 @@ Something I would be sad if I didn't share with the world is the idea of balance
 
 To me, life is about finding your objective, and then actively working towards getting to it, and happiness is found living in accordance with my values, which for me is only possible through balance - which itself is a “transient” instead of “steady” state if you will.
 
-## 05. Me in the context of other people
+## Me in the context of other people
 
 At my best I get very aware of people's internal state, and from this I can come up with a plan (which is where I see Relator and Individualization helping my Strategic). Something I had not noticed until my Reflected Best Self feedback was how much of what I do is meant to help others feel good. I apparently use humor a lot more than I realized, even when people around me are tired or stressed. I also tend to show that I care about people through what I do rather than what I say. Accomplishing a task and taking care of people are not two separate things to me.
 
-When I let the gremlin act though, I become more aware of what I think people around me think of me than of how they are actually doing, losing much of the Self-Assurance I have at my best, to which I react by not contributing or even being defensive when I do. I can see how when I let the gremlin do its thing, I take away from others too. Moving forward I want to be more aware of where my drive is coming from, and in a team setting learn to take people's questions for what they are instead of what the gremlin makes them out to be.
+When I let my insecurities get to me though, I become more aware of what I think people around me think of me than of how they are actually doing, losing much of the Self-Assurance I have at my best, to which I react by not contributing or even being defensive when I do. I can see how when I let my insecurities get to me, I take away from others too. Moving forward I want to be more aware of where my drive is coming from, and in a team setting learn to take people's questions for what they are instead of what I make them out to be.
 
 ## Good Will Hunting - our Quest Team
 
@@ -95,6 +99,12 @@ This purpose aligns with my idea of Balance and giving back. By being there for 
 
 We are not done with the project, we are just starting, but even now I have really learned how leadership is really not individual at all. We all came in with assumptions about each other that we shared extremely directly - things as in value differences and work ethics - and although we are quite different, we have so far been able to keep each other accountable and I have once again been reminded of the power of having people that don't exactly think like you around you - they have covered a lot of blind spots of mine regarding ethics and possible impacts.
 
-## 07. Moving forward
+## Moving forward
 
 Bottom line, a big part of becoming my ideal Leadership Self is learning to draw that quiet from inside me regardless of the situation I am in. I don't necessarily want to be in the situations that bring out my best all the time, but I do want to be able to show up for people the way I do when I am at my best, and I think that I can do this through finding my own balance, and from this I can share the balance with others.
+
+## What Leadership is to me now:
+
+To me, leadership comes as a result of two things: Finding my authentic self (which involves much of the self-discovery explained above) and aligning this authentic self with something the world needs (For example, lack of mentorship for young adults). When these two things are aligned, I can work towards an objective. To achieve this, it is often good to find a group of people with a similar goal, and then share the burden and pleasure of the journey with them. Leadership is courageously and authentically building something out of nothing. 
+
+I cannot wait to learn more about leadership and continue my journey of discovery and growth!
