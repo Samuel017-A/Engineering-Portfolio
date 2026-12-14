@@ -1,4 +1,3 @@
-
 ---
 layout: project
 title: Engineering Leadership - Semester 1
