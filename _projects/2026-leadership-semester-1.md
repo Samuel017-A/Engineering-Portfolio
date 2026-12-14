@@ -13,13 +13,13 @@ image: /assets/images/leadership-cover.jpg
 imagealt: "Engineering Leadership at Cornell University"
 ---
 
-## 01. A little about me
+## A little about me
 
 I am a mechanical engineering student at Cornell, class of 2029, interested in aerospace engineering and part of the Cornell Rocketry Team. Throughout this semester in the Engineering Leadership Program, I have spent a lot of time thinking about who I am, both in the context of me and in the context of other people.
 
 After reading all my past assignments, I found a huge contradiction of my idea of me. Trying to solve this contradiction though, showed me my ideal Leadership Self.
 
-## 02. My values
+## My values
 
 These are the five values I came up with through the values exercise, and what they mean to me:
 
@@ -42,7 +42,7 @@ These are the five values I came up with through the values exercise, and what t
   </figure>
 </div>
 
-## 03. Me at my best, and me at my worst
+## Me at my best, and me at my worst
 
 I have found that when I am at my best, I have quiet inside me. I am in a laser focused state fueled by my knowledge that there is a task to get done, most likely because I said it would get done, and that I have to do my best on it. This is confusing, as during these times I tend to be the most under pressure, which means it is also the times where I don't always feel the best.
 
@@ -61,7 +61,7 @@ I remember staying up with my project team to get analysis done, and remembering
 
 So me at my best is not necessarily the same as me performing at my best.
 
-## 04. My ideal Leadership Self
+## My ideal Leadership Self
 
 When I had to think about the future, with both the letter and stating my leadership purpose, I realized that what I crave the most, and the direction I want to head in, is balance. I thought about it as a balance between personal achievement and having a family, which to me meant being at peace with myself and having people to be peaceful with, but then I realized that this idea of balance transcends that.
 
@@ -82,7 +82,7 @@ At my best I get very aware of people's internal state, and from this I can come
 
 When I let the gremlin act though, I become more aware of what I think people around me think of me than of how they are actually doing, losing much of the Self-Assurance I have at my best, to which I react by not contributing or even being defensive when I do. I can see how when I let the gremlin do its thing, I take away from others too. Moving forward I want to be more aware of where my drive is coming from, and in a team setting learn to take people's questions for what they are instead of what the gremlin makes them out to be.
 
-## 06. Good Will Hunting - our Quest Team
+## Good Will Hunting - our Quest Team
 
 <figure class="my-4">
   <img src="{{ '/assets/images/quest-team.jpg' | relative_url }}" alt="The three members of the Good Will Hunting Quest Team standing in front of a world map" class="img-fluid rounded" loading="lazy" style="width:100%; max-height:480px; object-fit:contain;">
