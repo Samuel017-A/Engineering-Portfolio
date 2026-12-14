@@ -22,7 +22,6 @@ I am a Mechanical Engineering student at Cornell University interested in struct
   *Bachelor of Science in Mechanical Engineering*  
   Ithaca, NY  
   Expected Graduation: 2029  
-  GPA: 3.25/4.00
 
 - **Relevant Coursework:** Multivariable Calculus, Linear Algebra, Differential Equations, Physics (Mechanics and Electricity & Magnetism), Thermodynamics, Statics, and Laser and Photonics.
 
