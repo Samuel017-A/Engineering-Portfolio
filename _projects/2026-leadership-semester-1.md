@@ -1,16 +1,17 @@
 
 ---
 layout: project
-title: Engineering Leadership - Semester 1
-description: My reflections on who I am at my best, what I want to work towards, and what I have learned about leadership.
+title: "Engineering Leadership - Semester 1"
+description: "My leadership development, personal values, and pursuit of balance."
 technologies:
-  - ENGRG 3900
-  - Self-Awareness
+  - Leadership
   - Teamwork
   - Mentorship
 featured: true
+published: true
+permalink: /projects/2026-leadership-semester-1/
 image: /assets/images/leadership-cover.jpg
-imagealt: Samuel wearing his Cornell Rocketry quarter-zip
+imagealt: "Engineering Leadership at Cornell University"
 ---
 
 ## 01. A little about me
